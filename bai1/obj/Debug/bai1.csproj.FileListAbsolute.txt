@@ -1,0 +1,11 @@
+D:\Xuan Vinh\c#\WindowsFormsApp\wdfbaitap\bai1\bin\Debug\bai1.exe.config
+D:\Xuan Vinh\c#\WindowsFormsApp\wdfbaitap\bai1\bin\Debug\bai1.exe
+D:\Xuan Vinh\c#\WindowsFormsApp\wdfbaitap\bai1\bin\Debug\bai1.pdb
+D:\Xuan Vinh\c#\WindowsFormsApp\wdfbaitap\bai1\obj\Debug\bai1.csproj.AssemblyReference.cache
+D:\Xuan Vinh\c#\WindowsFormsApp\wdfbaitap\bai1\obj\Debug\bai1.Properties.Resources.resources
+D:\Xuan Vinh\c#\WindowsFormsApp\wdfbaitap\bai1\obj\Debug\bai1.csproj.GenerateResource.cache
+D:\Xuan Vinh\c#\WindowsFormsApp\wdfbaitap\bai1\obj\Debug\bai1.csproj.CoreCompileInputs.cache
+D:\Xuan Vinh\c#\WindowsFormsApp\wdfbaitap\bai1\obj\Debug\bai1.exe
+D:\Xuan Vinh\c#\WindowsFormsApp\wdfbaitap\bai1\obj\Debug\bai1.pdb
+D:\Xuan Vinh\c#\WindowsFormsApp\wdfbaitap\bai1\obj\Debug\bai1.exe.config
+D:\Xuan Vinh\c#\WindowsFormsApp\wdfbaitap\bai1\obj\Debug\bai1.formlogin.resources

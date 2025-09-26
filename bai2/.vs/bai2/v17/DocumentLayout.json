@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Xuan Vinh\\c#\\WindowsFormsApp\\wdfbaitap\\bai2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AD84D54E-F57A-4C02-9A78-90C1E20BEA05}|bai2.csproj|d:\\xuan vinh\\c#\\windowsformsapp\\wdfbaitap\\bai2\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD84D54E-F57A-4C02-9A78-90C1E20BEA05}|bai2.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD84D54E-F57A-4C02-9A78-90C1E20BEA05}|bai2.csproj|d:\\xuan vinh\\c#\\windowsformsapp\\wdfbaitap\\bai2\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{AD84D54E-F57A-4C02-9A78-90C1E20BEA05}|bai2.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\Xuan Vinh\\c#\\WindowsFormsApp\\wdfbaitap\\bai2\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "D:\\Xuan Vinh\\c#\\WindowsFormsApp\\wdfbaitap\\bai2\\Form1.cs",
+              "RelativeToolTip": "Form1.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAawCIAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T01:28:42.033Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\Xuan Vinh\\c#\\WindowsFormsApp\\wdfbaitap\\bai2\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "D:\\Xuan Vinh\\c#\\WindowsFormsApp\\wdfbaitap\\bai2\\Form1.cs [Design]",
+              "RelativeToolTip": "Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T16:16:09.84Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
